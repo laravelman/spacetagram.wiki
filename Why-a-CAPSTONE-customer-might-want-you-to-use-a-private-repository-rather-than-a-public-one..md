@@ -1,0 +1,1 @@
+The CAPSTONE customer may want this project to be kept private in order to protect the encryption algorithm which if revealed can lead to data leak of users. There are chances that someone can replicate the platform and use it in a negative way. It is always better to have a private repository to protect customer from these type of threats.
